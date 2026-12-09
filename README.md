@@ -5,6 +5,9 @@ I developed an IT Asset Management Dashboard using Tableau to analyze and monito
 
 ## Live Dashboard
 [View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/bandjougoudrame07/viz/ITAssetManagementDashboard_17967929374880/ITAssetManagementDashboard)
+## Dashboard Preview
+
+![IT Asset Management Dashboard](Dashboard.png)
 
 ## Tools and Technologies
 - Tableau Public
