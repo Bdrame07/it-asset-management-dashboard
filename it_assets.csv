@@ -1,0 +1,201 @@
+asset_id,device_type,manufacturer,model,department,operating_system,ram_gb,storage_gb,purchase_date,purchase_cost,device_status,security_status,maintenance_status
+IT-001,Laptop,Dell,Latitude 5440,Engineering,Windows 11,16,512,2025-06-15,1200.0,Active,Up to Date,Not Required
+IT-002,Laptop,Lenovo,Think Series,HR,Windows 11,8,256,2026-06-10,924.0,Active,Up to Date,Not Required
+IT-003,Desktop,Apple,Mac Series,IT,macOS,32,1024,2026-05-04,1061.0,Active,Up to Date,Not Required
+IT-004,Laptop,Dell,OptiPlex / Latitude,Operations,Windows 11,16,512,2026-03-28,1198.0,Active,Up to Date,Not Required
+IT-005,Laptop,HP,Elite Series,Engineering,Windows 11,8,256,2026-02-19,1335.0,Active,Up to Date,Not Required
+IT-006,Desktop,Lenovo,Think Series,Finance,Windows 11,32,1024,2026-01-13,1472.0,Active,Up to Date,Not Required
+IT-007,Laptop,Apple,Mac Series,HR,macOS,16,512,2025-12-07,1609.0,Inactive,Update Required,Not Required
+IT-008,Laptop,Dell,OptiPlex / Latitude,IT,Windows 11,8,256,2025-10-31,1746.0,Active,Up to Date,Not Required
+IT-009,Desktop,HP,Elite Series,Operations,Windows 11,32,1024,2025-09-24,1883.0,Active,Up to Date,Maintenance Required
+IT-010,Laptop,Lenovo,Think Series,Engineering,Windows 11,16,512,2025-08-18,2020.0,Active,Up to Date,Not Required
+IT-011,Laptop,Apple,Mac Series,Finance,macOS,8,256,2025-07-12,2157.0,Retired,Up to Date,Replacement Required
+IT-012,Desktop,Dell,OptiPlex / Latitude,HR,Windows 11,32,1024,2025-06-05,694.0,Active,Up to Date,Not Required
+IT-013,Laptop,HP,Elite Series,IT,Windows 11,16,512,2025-04-29,831.0,Active,At Risk,Not Required
+IT-014,Laptop,Lenovo,Think Series,Operations,Windows 11,8,256,2025-03-23,968.0,Inactive,Update Required,Not Required
+IT-015,Desktop,Apple,Mac Series,Engineering,macOS,32,1024,2025-02-14,1105.0,Active,Up to Date,Not Required
+IT-016,Laptop,Dell,OptiPlex / Latitude,Finance,Windows 11,16,512,2025-01-08,1242.0,Active,Up to Date,Not Required
+IT-017,Laptop,HP,Elite Series,HR,Windows 11,8,256,2024-12-02,1379.0,Active,Up to Date,Not Required
+IT-018,Desktop,Lenovo,Think Series,IT,Windows 11,32,1024,2024-10-26,1516.0,Active,Up to Date,Maintenance Required
+IT-019,Laptop,Apple,Mac Series,Operations,macOS,16,512,2024-09-19,1653.0,Active,Up to Date,Not Required
+IT-020,Laptop,Dell,OptiPlex / Latitude,Engineering,Windows 11,8,256,2024-08-13,1790.0,Active,Up to Date,Not Required
+IT-021,Desktop,HP,Elite Series,Finance,Windows 11,32,1024,2024-07-07,1927.0,Inactive,Update Required,Not Required
+IT-022,Laptop,Lenovo,Think Series,HR,Windows 11,16,512,2024-05-31,2064.0,Retired,Up to Date,Replacement Required
+IT-023,Laptop,Apple,Mac Series,IT,macOS,8,256,2024-04-24,2201.0,Active,Up to Date,Not Required
+IT-024,Desktop,Dell,OptiPlex / Latitude,Operations,Windows 11,32,1024,2024-03-18,738.0,Active,Up to Date,Not Required
+IT-025,Laptop,HP,Elite Series,Engineering,Windows 11,16,512,2024-02-10,875.0,Active,Up to Date,Not Required
+IT-026,Laptop,Lenovo,Think Series,Finance,Windows 11,8,256,2024-01-04,1012.0,Active,At Risk,Not Required
+IT-027,Desktop,Apple,Mac Series,HR,macOS,32,1024,2023-11-28,1149.0,Active,Up to Date,Maintenance Required
+IT-028,Laptop,Dell,OptiPlex / Latitude,IT,Windows 11,16,512,2023-10-22,1286.0,Inactive,Update Required,Not Required
+IT-029,Laptop,HP,Elite Series,Operations,Windows 11,8,256,2023-09-15,1423.0,Active,Up to Date,Not Required
+IT-030,Desktop,Lenovo,Think Series,Engineering,Windows 11,32,1024,2023-08-09,1560.0,Active,Up to Date,Not Required
+IT-031,Laptop,Apple,Mac Series,Finance,macOS,16,512,2023-07-03,1697.0,Active,Up to Date,Not Required
+IT-032,Laptop,Dell,OptiPlex / Latitude,HR,Windows 11,8,256,2023-05-27,1834.0,Active,Up to Date,Not Required
+IT-033,Desktop,HP,Elite Series,IT,Windows 11,32,1024,2023-04-20,1971.0,Retired,Up to Date,Replacement Required
+IT-034,Laptop,Lenovo,Think Series,Operations,Windows 11,16,512,2023-03-14,2108.0,Active,Up to Date,Not Required
+IT-035,Laptop,Apple,Mac Series,Engineering,macOS,8,256,2023-02-05,2245.0,Inactive,Update Required,Not Required
+IT-036,Desktop,Dell,OptiPlex / Latitude,Finance,Windows 11,32,1024,2022-12-30,782.0,Active,Up to Date,Maintenance Required
+IT-037,Laptop,HP,Elite Series,HR,Windows 11,16,512,2022-11-23,919.0,Active,Up to Date,Not Required
+IT-038,Laptop,Lenovo,Think Series,IT,Windows 11,8,256,2026-08-17,1056.0,Active,Up to Date,Not Required
+IT-039,Desktop,Apple,Mac Series,Operations,macOS,32,1024,2026-07-11,1193.0,Active,At Risk,Not Required
+IT-040,Laptop,Dell,OptiPlex / Latitude,Engineering,Windows 11,16,512,2026-06-04,1330.0,Active,Up to Date,Not Required
+IT-041,Laptop,HP,Elite Series,Finance,Windows 11,8,256,2026-04-28,1467.0,Active,Up to Date,Not Required
+IT-042,Desktop,Lenovo,Think Series,HR,Windows 11,32,1024,2026-03-22,1604.0,Inactive,Update Required,Not Required
+IT-043,Laptop,Apple,Mac Series,IT,macOS,16,512,2026-02-13,1741.0,Active,Up to Date,Not Required
+IT-044,Laptop,Dell,OptiPlex / Latitude,Operations,Windows 11,8,256,2026-01-07,1878.0,Retired,Up to Date,Replacement Required
+IT-045,Desktop,HP,Elite Series,Engineering,Windows 11,32,1024,2025-12-01,2015.0,Active,Up to Date,Maintenance Required
+IT-046,Laptop,Lenovo,Think Series,Finance,Windows 11,16,512,2025-10-25,2152.0,Active,Up to Date,Not Required
+IT-047,Laptop,Apple,Mac Series,HR,macOS,8,256,2025-09-18,689.0,Active,Up to Date,Not Required
+IT-048,Desktop,Dell,OptiPlex / Latitude,IT,Windows 11,32,1024,2025-08-12,826.0,Active,Up to Date,Not Required
+IT-049,Laptop,HP,Elite Series,Operations,Windows 11,16,512,2025-07-06,963.0,Inactive,Update Required,Not Required
+IT-050,Laptop,Lenovo,Think Series,Engineering,Windows 11,8,256,2025-05-30,1100.0,Active,Up to Date,Not Required
+IT-051,Desktop,Apple,Mac Series,Finance,macOS,32,1024,2025-04-23,1237.0,Active,Up to Date,Not Required
+IT-052,Laptop,Dell,OptiPlex / Latitude,HR,Windows 11,16,512,2025-03-17,1374.0,Active,At Risk,Not Required
+IT-053,Laptop,HP,Elite Series,IT,Windows 11,8,256,2025-02-08,1511.0,Active,Up to Date,Not Required
+IT-054,Desktop,Lenovo,Think Series,Operations,Windows 11,32,1024,2025-01-02,1648.0,Active,Up to Date,Maintenance Required
+IT-055,Laptop,Apple,Mac Series,Engineering,macOS,16,512,2024-11-26,1785.0,Retired,Up to Date,Replacement Required
+IT-056,Laptop,Dell,OptiPlex / Latitude,Finance,Windows 11,8,256,2024-10-20,1922.0,Inactive,Update Required,Not Required
+IT-057,Desktop,HP,Elite Series,HR,Windows 11,32,1024,2024-09-13,2059.0,Active,Up to Date,Not Required
+IT-058,Laptop,Lenovo,Think Series,IT,Windows 11,16,512,2024-08-07,2196.0,Active,Up to Date,Not Required
+IT-059,Laptop,Apple,Mac Series,Operations,macOS,8,256,2024-07-01,733.0,Active,Up to Date,Not Required
+IT-060,Desktop,Dell,OptiPlex / Latitude,Engineering,Windows 11,32,1024,2024-05-25,870.0,Active,Up to Date,Not Required
+IT-061,Laptop,HP,Elite Series,Finance,Windows 11,16,512,2024-04-18,1007.0,Active,Up to Date,Not Required
+IT-062,Laptop,Lenovo,Think Series,HR,Windows 11,8,256,2024-03-12,1144.0,Active,Up to Date,Not Required
+IT-063,Desktop,Apple,Mac Series,IT,macOS,32,1024,2024-02-04,1281.0,Inactive,Update Required,Maintenance Required
+IT-064,Laptop,Dell,OptiPlex / Latitude,Operations,Windows 11,16,512,2023-12-29,1418.0,Active,Up to Date,Not Required
+IT-065,Laptop,HP,Elite Series,Engineering,Windows 11,8,256,2023-11-22,1555.0,Active,At Risk,Not Required
+IT-066,Desktop,Lenovo,Think Series,Finance,Windows 11,32,1024,2023-10-16,1692.0,Retired,Up to Date,Replacement Required
+IT-067,Laptop,Apple,Mac Series,HR,macOS,16,512,2023-09-09,1829.0,Active,Up to Date,Not Required
+IT-068,Laptop,Dell,OptiPlex / Latitude,IT,Windows 11,8,256,2023-08-03,1966.0,Active,Up to Date,Not Required
+IT-069,Desktop,HP,Elite Series,Operations,Windows 11,32,1024,2023-06-27,2103.0,Active,Up to Date,Not Required
+IT-070,Laptop,Lenovo,Think Series,Engineering,Windows 11,16,512,2023-05-21,2240.0,Inactive,Update Required,Not Required
+IT-071,Laptop,Apple,Mac Series,Finance,macOS,8,256,2023-04-14,777.0,Active,Up to Date,Not Required
+IT-072,Desktop,Dell,OptiPlex / Latitude,HR,Windows 11,32,1024,2023-03-08,914.0,Active,Up to Date,Maintenance Required
+IT-073,Laptop,HP,Elite Series,IT,Windows 11,16,512,2023-01-30,1051.0,Active,Up to Date,Not Required
+IT-074,Laptop,Lenovo,Think Series,Operations,Windows 11,8,256,2022-12-24,1188.0,Active,Up to Date,Not Required
+IT-075,Desktop,Apple,Mac Series,Engineering,macOS,32,1024,2022-11-17,1325.0,Active,Up to Date,Not Required
+IT-076,Laptop,Dell,OptiPlex / Latitude,Finance,Windows 11,16,512,2026-08-11,1462.0,Active,Up to Date,Not Required
+IT-077,Laptop,HP,Elite Series,HR,Windows 11,8,256,2026-07-05,1599.0,Retired,Update Required,Replacement Required
+IT-078,Desktop,Lenovo,Think Series,IT,Windows 11,32,1024,2026-05-29,1736.0,Active,At Risk,Not Required
+IT-079,Laptop,Apple,Mac Series,Operations,macOS,16,512,2026-04-22,1873.0,Active,Up to Date,Not Required
+IT-080,Laptop,Dell,OptiPlex / Latitude,Engineering,Windows 11,8,256,2026-03-16,2010.0,Active,Up to Date,Not Required
+IT-081,Desktop,HP,Elite Series,Finance,Windows 11,32,1024,2026-02-07,2147.0,Active,Up to Date,Maintenance Required
+IT-082,Laptop,Lenovo,Think Series,HR,Windows 11,16,512,2026-01-01,684.0,Active,Up to Date,Not Required
+IT-083,Laptop,Apple,Mac Series,IT,macOS,8,256,2025-11-25,821.0,Active,Up to Date,Not Required
+IT-084,Desktop,Dell,OptiPlex / Latitude,Operations,Windows 11,32,1024,2025-10-19,958.0,Inactive,Update Required,Not Required
+IT-085,Laptop,HP,Elite Series,Engineering,Windows 11,16,512,2025-09-12,1095.0,Active,Up to Date,Not Required
+IT-086,Laptop,Lenovo,Think Series,Finance,Windows 11,8,256,2025-08-06,1232.0,Active,Up to Date,Not Required
+IT-087,Desktop,Apple,Mac Series,HR,macOS,32,1024,2025-06-30,1369.0,Active,Up to Date,Not Required
+IT-088,Laptop,Dell,OptiPlex / Latitude,IT,Windows 11,16,512,2025-05-24,1506.0,Retired,Up to Date,Replacement Required
+IT-089,Laptop,HP,Elite Series,Operations,Windows 11,8,256,2025-04-17,1643.0,Active,Up to Date,Not Required
+IT-090,Desktop,Lenovo,Think Series,Engineering,Windows 11,32,1024,2025-03-11,1780.0,Active,Up to Date,Maintenance Required
+IT-091,Laptop,Apple,Mac Series,Finance,macOS,16,512,2025-02-02,1917.0,Inactive,Update Required,Not Required
+IT-092,Laptop,Dell,OptiPlex / Latitude,HR,Windows 11,8,256,2024-12-27,2054.0,Active,Up to Date,Not Required
+IT-093,Desktop,HP,Elite Series,IT,Windows 11,32,1024,2024-11-20,2191.0,Active,Up to Date,Not Required
+IT-094,Laptop,Lenovo,Think Series,Operations,Windows 11,16,512,2024-10-14,728.0,Active,Up to Date,Not Required
+IT-095,Laptop,Apple,Mac Series,Engineering,macOS,8,256,2024-09-07,865.0,Active,Up to Date,Not Required
+IT-096,Desktop,Dell,OptiPlex / Latitude,Finance,Windows 11,32,1024,2024-08-01,1002.0,Active,Up to Date,Not Required
+IT-097,Laptop,HP,Elite Series,HR,Windows 11,16,512,2024-06-25,1139.0,Active,Up to Date,Not Required
+IT-098,Laptop,Lenovo,Think Series,IT,Windows 11,8,256,2024-05-19,1276.0,Inactive,Update Required,Not Required
+IT-099,Desktop,Apple,Mac Series,Operations,macOS,32,1024,2024-04-12,1413.0,Retired,Up to Date,Replacement Required
+IT-100,Laptop,Dell,OptiPlex / Latitude,Engineering,Windows 11,16,512,2024-03-06,1550.0,Active,Up to Date,Not Required
+IT-101,Laptop,HP,Elite Series,Finance,Windows 11,8,256,2024-01-29,1687.0,Active,Up to Date,Not Required
+IT-102,Desktop,Lenovo,Think Series,HR,Windows 11,32,1024,2023-12-23,1824.0,Active,Up to Date,Not Required
+IT-103,Laptop,Apple,Mac Series,IT,macOS,16,512,2023-11-16,1961.0,Active,Up to Date,Not Required
+IT-104,Laptop,Dell,OptiPlex / Latitude,Operations,Windows 11,8,256,2023-10-10,2098.0,Active,At Risk,Not Required
+IT-105,Desktop,HP,Elite Series,Engineering,Windows 11,32,1024,2023-09-03,2235.0,Inactive,Update Required,Not Required
+IT-106,Laptop,Lenovo,Think Series,Finance,Windows 11,16,512,2023-07-28,772.0,Active,Up to Date,Not Required
+IT-107,Laptop,Apple,Mac Series,HR,macOS,8,256,2023-06-21,909.0,Active,Up to Date,Not Required
+IT-108,Desktop,Dell,OptiPlex / Latitude,IT,Windows 11,32,1024,2023-05-15,1046.0,Active,Up to Date,Maintenance Required
+IT-109,Laptop,HP,Elite Series,Operations,Windows 11,16,512,2023-04-08,1183.0,Active,Up to Date,Not Required
+IT-110,Laptop,Lenovo,Think Series,Engineering,Windows 11,8,256,2023-03-02,1320.0,Retired,Up to Date,Replacement Required
+IT-111,Desktop,Apple,Mac Series,Finance,macOS,32,1024,2023-01-24,1457.0,Active,Up to Date,Not Required
+IT-112,Laptop,Dell,OptiPlex / Latitude,HR,Windows 11,16,512,2022-12-18,1594.0,Inactive,Update Required,Not Required
+IT-113,Laptop,HP,Elite Series,IT,Windows 11,8,256,2022-11-11,1731.0,Active,Up to Date,Not Required
+IT-114,Desktop,Lenovo,Think Series,Operations,Windows 11,32,1024,2026-08-05,1868.0,Active,Up to Date,Not Required
+IT-115,Laptop,Apple,Mac Series,Engineering,macOS,16,512,2026-06-29,2005.0,Active,Up to Date,Not Required
+IT-116,Laptop,Dell,OptiPlex / Latitude,Finance,Windows 11,8,256,2026-05-23,2142.0,Active,Up to Date,Not Required
+IT-117,Desktop,HP,Elite Series,HR,Windows 11,32,1024,2026-04-16,679.0,Active,At Risk,Maintenance Required
+IT-118,Laptop,Lenovo,Think Series,IT,Windows 11,16,512,2026-03-10,816.0,Active,Up to Date,Not Required
+IT-119,Laptop,Apple,Mac Series,Operations,macOS,8,256,2026-02-01,953.0,Inactive,Update Required,Not Required
+IT-120,Desktop,Dell,OptiPlex / Latitude,Engineering,Windows 11,32,1024,2025-12-26,1090.0,Active,Up to Date,Not Required
+IT-121,Laptop,HP,Elite Series,Finance,Windows 11,16,512,2025-11-19,1227.0,Retired,Up to Date,Replacement Required
+IT-122,Laptop,Lenovo,Think Series,HR,Windows 11,8,256,2025-10-13,1364.0,Active,Up to Date,Not Required
+IT-123,Desktop,Apple,Mac Series,IT,macOS,32,1024,2025-09-06,1501.0,Active,Up to Date,Not Required
+IT-124,Laptop,Dell,OptiPlex / Latitude,Operations,Windows 11,16,512,2025-07-31,1638.0,Active,Up to Date,Not Required
+IT-125,Laptop,HP,Elite Series,Engineering,Windows 11,8,256,2025-06-24,1775.0,Active,Up to Date,Not Required
+IT-126,Desktop,Lenovo,Think Series,Finance,Windows 11,32,1024,2025-05-18,1912.0,Inactive,Update Required,Maintenance Required
+IT-127,Laptop,Apple,Mac Series,HR,macOS,16,512,2025-04-11,2049.0,Active,Up to Date,Not Required
+IT-128,Laptop,Dell,OptiPlex / Latitude,IT,Windows 11,8,256,2025-03-05,2186.0,Active,Up to Date,Not Required
+IT-129,Desktop,HP,Elite Series,Operations,Windows 11,32,1024,2025-01-27,723.0,Active,Up to Date,Not Required
+IT-130,Laptop,Lenovo,Think Series,Engineering,Windows 11,16,512,2024-12-21,860.0,Active,At Risk,Not Required
+IT-131,Laptop,Apple,Mac Series,Finance,macOS,8,256,2024-11-14,997.0,Active,Up to Date,Not Required
+IT-132,Desktop,Dell,OptiPlex / Latitude,HR,Windows 11,32,1024,2024-10-08,1134.0,Retired,Up to Date,Replacement Required
+IT-133,Laptop,HP,Elite Series,IT,Windows 11,16,512,2024-09-01,1271.0,Inactive,Update Required,Not Required
+IT-134,Laptop,Lenovo,Think Series,Operations,Windows 11,8,256,2024-07-26,1408.0,Active,Up to Date,Not Required
+IT-135,Desktop,Apple,Mac Series,Engineering,macOS,32,1024,2024-06-19,1545.0,Active,Up to Date,Maintenance Required
+IT-136,Laptop,Dell,OptiPlex / Latitude,Finance,Windows 11,16,512,2024-05-13,1682.0,Active,Up to Date,Not Required
+IT-137,Laptop,HP,Elite Series,HR,Windows 11,8,256,2024-04-06,1819.0,Active,Up to Date,Not Required
+IT-138,Desktop,Lenovo,Think Series,IT,Windows 11,32,1024,2024-02-29,1956.0,Active,Up to Date,Not Required
+IT-139,Laptop,Apple,Mac Series,Operations,macOS,16,512,2024-01-23,2093.0,Active,Up to Date,Not Required
+IT-140,Laptop,Dell,OptiPlex / Latitude,Engineering,Windows 11,8,256,2023-12-17,2230.0,Inactive,Update Required,Not Required
+IT-141,Desktop,HP,Elite Series,Finance,Windows 11,32,1024,2023-11-10,767.0,Active,Up to Date,Not Required
+IT-142,Laptop,Lenovo,Think Series,HR,Windows 11,16,512,2023-10-04,904.0,Active,Up to Date,Not Required
+IT-143,Laptop,Apple,Mac Series,IT,macOS,8,256,2023-08-28,1041.0,Retired,At Risk,Replacement Required
+IT-144,Desktop,Dell,OptiPlex / Latitude,Operations,Windows 11,32,1024,2023-07-22,1178.0,Active,Up to Date,Maintenance Required
+IT-145,Laptop,HP,Elite Series,Engineering,Windows 11,16,512,2023-06-15,1315.0,Active,Up to Date,Not Required
+IT-146,Laptop,Lenovo,Think Series,Finance,Windows 11,8,256,2023-05-09,1452.0,Active,Up to Date,Not Required
+IT-147,Desktop,Apple,Mac Series,HR,macOS,32,1024,2023-04-02,1589.0,Inactive,Update Required,Not Required
+IT-148,Laptop,Dell,OptiPlex / Latitude,IT,Windows 11,16,512,2023-02-24,1726.0,Active,Up to Date,Not Required
+IT-149,Laptop,HP,Elite Series,Operations,Windows 11,8,256,2023-01-18,1863.0,Active,Up to Date,Not Required
+IT-150,Desktop,Lenovo,Think Series,Engineering,Windows 11,32,1024,2022-12-12,2000.0,Active,Up to Date,Not Required
+IT-151,Laptop,Apple,Mac Series,Finance,macOS,16,512,2022-11-05,2137.0,Active,Up to Date,Not Required
+IT-152,Laptop,Dell,OptiPlex / Latitude,HR,Windows 11,8,256,2026-07-30,674.0,Active,Up to Date,Not Required
+IT-153,Desktop,HP,Elite Series,IT,Windows 11,32,1024,2026-06-23,811.0,Active,Up to Date,Maintenance Required
+IT-154,Laptop,Lenovo,Think Series,Operations,Windows 11,16,512,2026-05-17,948.0,Retired,Update Required,Replacement Required
+IT-155,Laptop,Apple,Mac Series,Engineering,macOS,8,256,2026-04-10,1085.0,Active,Up to Date,Not Required
+IT-156,Desktop,Dell,OptiPlex / Latitude,Finance,Windows 11,32,1024,2026-03-04,1222.0,Active,At Risk,Not Required
+IT-157,Laptop,HP,Elite Series,HR,Windows 11,16,512,2026-01-26,1359.0,Active,Up to Date,Not Required
+IT-158,Laptop,Lenovo,Think Series,IT,Windows 11,8,256,2025-12-20,1496.0,Active,Up to Date,Not Required
+IT-159,Desktop,Apple,Mac Series,Operations,macOS,32,1024,2025-11-13,1633.0,Active,Up to Date,Not Required
+IT-160,Laptop,Dell,OptiPlex / Latitude,Engineering,Windows 11,16,512,2025-10-07,1770.0,Active,Up to Date,Not Required
+IT-161,Laptop,HP,Elite Series,Finance,Windows 11,8,256,2025-08-31,1907.0,Inactive,Update Required,Not Required
+IT-162,Desktop,Lenovo,Think Series,HR,Windows 11,32,1024,2025-07-25,2044.0,Active,Up to Date,Maintenance Required
+IT-163,Laptop,Apple,Mac Series,IT,macOS,16,512,2025-06-18,2181.0,Active,Up to Date,Not Required
+IT-164,Laptop,Dell,OptiPlex / Latitude,Operations,Windows 11,8,256,2025-05-12,718.0,Active,Up to Date,Not Required
+IT-165,Desktop,HP,Elite Series,Engineering,Windows 11,32,1024,2025-04-05,855.0,Retired,Up to Date,Replacement Required
+IT-166,Laptop,Lenovo,Think Series,Finance,Windows 11,16,512,2025-02-27,992.0,Active,Up to Date,Not Required
+IT-167,Laptop,Apple,Mac Series,HR,macOS,8,256,2025-01-21,1129.0,Active,Up to Date,Not Required
+IT-168,Desktop,Dell,OptiPlex / Latitude,IT,Windows 11,32,1024,2024-12-15,1266.0,Inactive,Update Required,Not Required
+IT-169,Laptop,HP,Elite Series,Operations,Windows 11,16,512,2024-11-08,1403.0,Active,At Risk,Not Required
+IT-170,Laptop,Lenovo,Think Series,Engineering,Windows 11,8,256,2024-10-02,1540.0,Active,Up to Date,Not Required
+IT-171,Desktop,Apple,Mac Series,Finance,macOS,32,1024,2024-08-26,1677.0,Active,Up to Date,Maintenance Required
+IT-172,Laptop,Dell,OptiPlex / Latitude,HR,Windows 11,16,512,2024-07-20,1814.0,Active,Up to Date,Not Required
+IT-173,Laptop,HP,Elite Series,IT,Windows 11,8,256,2024-06-13,1951.0,Active,Up to Date,Not Required
+IT-174,Desktop,Lenovo,Think Series,Operations,Windows 11,32,1024,2024-05-07,2088.0,Active,Up to Date,Not Required
+IT-175,Laptop,Apple,Mac Series,Engineering,macOS,16,512,2024-03-31,2225.0,Inactive,Update Required,Not Required
+IT-176,Laptop,Dell,OptiPlex / Latitude,Finance,Windows 11,8,256,2024-02-23,762.0,Retired,Up to Date,Replacement Required
+IT-177,Desktop,HP,Elite Series,HR,Windows 11,32,1024,2024-01-17,899.0,Active,Up to Date,Not Required
+IT-178,Laptop,Lenovo,Think Series,IT,Windows 11,16,512,2023-12-11,1036.0,Active,Up to Date,Not Required
+IT-179,Laptop,Apple,Mac Series,Operations,macOS,8,256,2023-11-04,1173.0,Active,Up to Date,Not Required
+IT-180,Desktop,Dell,OptiPlex / Latitude,Engineering,Windows 11,32,1024,2023-09-28,1310.0,Active,Up to Date,Maintenance Required
+IT-181,Laptop,HP,Elite Series,Finance,Windows 11,16,512,2023-08-22,1447.0,Active,Up to Date,Not Required
+IT-182,Laptop,Lenovo,Think Series,HR,Windows 11,8,256,2023-07-16,1584.0,Inactive,Update Required,Not Required
+IT-183,Desktop,Apple,Mac Series,IT,macOS,32,1024,2023-06-09,1721.0,Active,Up to Date,Not Required
+IT-184,Laptop,Dell,OptiPlex / Latitude,Operations,Windows 11,16,512,2023-05-03,1858.0,Active,Up to Date,Not Required
+IT-185,Laptop,HP,Elite Series,Engineering,Windows 11,8,256,2023-03-27,1995.0,Active,Up to Date,Not Required
+IT-186,Desktop,Lenovo,Think Series,Finance,Windows 11,32,1024,2023-02-18,2132.0,Active,Up to Date,Not Required
+IT-187,Laptop,Apple,Mac Series,HR,macOS,16,512,2023-01-12,669.0,Retired,Up to Date,Replacement Required
+IT-188,Laptop,Dell,OptiPlex / Latitude,IT,Windows 11,8,256,2022-12-06,806.0,Active,Up to Date,Not Required
+IT-189,Desktop,HP,Elite Series,Operations,Windows 11,32,1024,2022-10-30,943.0,Inactive,Update Required,Maintenance Required
+IT-190,Laptop,Lenovo,Think Series,Engineering,Windows 11,16,512,2026-07-24,1080.0,Active,Up to Date,Not Required
+IT-191,Laptop,Apple,Mac Series,Finance,macOS,8,256,2026-06-17,1217.0,Active,Up to Date,Not Required
+IT-192,Desktop,Dell,OptiPlex / Latitude,HR,Windows 11,32,1024,2026-05-11,1354.0,Active,Up to Date,Not Required
+IT-193,Laptop,HP,Elite Series,IT,Windows 11,16,512,2026-04-04,1491.0,Active,Up to Date,Not Required
+IT-194,Laptop,Lenovo,Think Series,Operations,Windows 11,8,256,2026-02-26,1628.0,Active,Up to Date,Not Required
+IT-195,Desktop,Apple,Mac Series,Engineering,macOS,32,1024,2026-01-20,1765.0,Active,At Risk,Not Required
+IT-196,Laptop,Dell,OptiPlex / Latitude,Finance,Windows 11,16,512,2025-12-14,1902.0,Inactive,Update Required,Not Required
+IT-197,Laptop,HP,Elite Series,HR,Windows 11,8,256,2025-11-07,2039.0,Active,Up to Date,Not Required
+IT-198,Desktop,Lenovo,Think Series,IT,Windows 11,32,1024,2025-10-01,2176.0,Retired,Up to Date,Replacement Required
+IT-199,Laptop,Apple,Mac Series,Operations,macOS,16,512,2025-08-25,713.0,Active,Up to Date,Not Required
+IT-200,Laptop,Dell,OptiPlex / Latitude,Engineering,Windows 11,8,256,2025-07-19,850.0,Active,Up to Date,Not Required
